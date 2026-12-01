@@ -1,0 +1,51 @@
+{
+    "name": "PPTX Editor",
+    "directory": "pptx-editor",
+    "type" : "new",
+    "category": "PPTX Viewers & Editors",
+    "hideOnDevice": true,
+    "ftName": "pptx-editor",
+    "samples": [
+        {
+            "url": "default",
+            "name": "Default Functionalities",
+            "type" : "new",
+            "category": "PPTX Editor",
+            "description": "This example demonstrates how to view, present, navigate, and print PowerPoint presentations (PPTX) online using the PPTX editor.",
+            "api": {
+                "PptxEditor": [
+                    "documentPath"
+                ],
+                "Toolbar": [
+                    "toolbar"
+                ],
+                "ThumbnailView": [
+                    "thumbnailView"
+                ],
+                "Magnification": [
+                    "magnification"
+                ],
+                "Navigation": [
+                    "navigation"
+                ]
+            }
+        },
+        {
+            "url": "ribbon-customization",
+            "name": "Ribbon Customization",
+            "type" : "new",
+            "category": "Customization",
+            "description": "This example demonstrates how to customize the PPTX Editor ribbon by showing or hiding tabs and groups, and enabling or disabling items.",
+            "api": {
+                "PptxEditor": [
+                    "showRibbonTab",
+                    "hideRibbonTab",
+                    "showRibbonGroup",
+                    "hideRibbonGroup",
+                    "enableRibbonItem",
+                    "disableRibbonItem"
+                ]
+            }
+        }
+    ]
+}
