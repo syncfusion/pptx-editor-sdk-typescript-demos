@@ -1,13 +1,13 @@
 {
     "name": "@syncfusion/ej2-pptxeditor-ts-samples",
-    "version": "1.0.0",
+    "version": "35.2.12",
     "description": "Samples for Syncfusion Essential JS 2",
     "author": "Syncfusion Inc.",
     "license": "SEE LICENSE IN license",
     "dependencies": {
-        "@syncfusion/ej2-base": "^35.2.12",
-        "@syncfusion/ej2-buttons": "^35.2.12",
-        "@syncfusion/ej2-data": "^35.2.12",
+        "@syncfusion/ej2-base": "*",
+        "@syncfusion/ej2-buttons": "*",
+        "@syncfusion/ej2-data": "*",
         "@syncfusion/ej2-dropdowns": "*",
         "@syncfusion/ej2-grids": "*",
         "@syncfusion/ej2-image-editor": "*",
@@ -15,8 +15,8 @@
         "@syncfusion/ej2-layouts": "*",
         "@syncfusion/ej2-lists": "*",
         "@syncfusion/ej2-navigations": "*",
-        "@syncfusion/ej2-notifications": "^35.2.12",
-        "@syncfusion/ej2-popups": "^35.2.12",
+        "@syncfusion/ej2-notifications": "*",
+        "@syncfusion/ej2-popups": "*",
         "@syncfusion/ej2-pptxeditor": "*",
         "crossroads": "^0.12.2",
         "hasher": "^1.2.0"
