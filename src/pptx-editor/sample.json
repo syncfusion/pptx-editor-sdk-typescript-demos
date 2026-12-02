@@ -29,6 +29,23 @@
                     "navigation"
                 ]
             }
+        },
+        {
+            "url": "ribbon-customization",
+            "name": "Ribbon Customization",
+            "type" : "new",
+            "category": "Customization",
+            "description": "This example demonstrates how to customize the PPTX Editor ribbon by showing or hiding tabs and groups, and enabling or disabling items.",
+            "api": {
+                "PptxEditor": [
+                    "showRibbonTab",
+                    "hideRibbonTab",
+                    "showRibbonGroup",
+                    "hideRibbonGroup",
+                    "enableRibbonItem",
+                    "disableRibbonItem"
+                ]
+            }
         }
     ]
 }
